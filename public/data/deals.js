@@ -1,38 +1,12 @@
 window.DEALS = {
   "meta": {
     "source_url": "https://www.amcompute.com/gpu-financing-tracker",
-    "scraped_at": "2026-12-02T10:28:30+00:00",
+    "scraped_at": "2026-12-03T14:48:09+00:00",
     "upstream_updated": "December 1, 2026",
     "deal_count": 132,
     "total_musd": 484493.0,
-    "new_since_last_run": [
-      "core-scientific-2026-11-ddtl-1-1b",
-      "coreweave-2026-11-term-loan-4-3b",
-      "applied-digital-2026-11-ddtl-300m",
-      "corvex-2026-11-gpu-backed-facility-38m",
-      "whitefiber-2026-11-term-loan-300m",
-      "nexgen-cloud-hyperstack-2026-10-term-loan-106m",
-      "hive-buzz-hpc-2026-10-gpu-backed-facility-129m",
-      "anthropic-2026-10-equipment-lease-63b",
-      "xai-2026-10-equipment-lease-40b",
-      "terawulf-2026-10-revolver-400m",
-      "nebius-2026-10-term-loan-3-5b",
-      "crusoe-2026-10-other-700m",
-      "cipher-digital-2026-10-convertible-notes-850m",
-      "anthropic-2026-10-vendor-financing-42b",
-      "cleanspark-2026-09-senior-notes-2-3b",
-      "nscale-2026-09-convertible-notes-2-4b",
-      "iren-2026-08-equipment-lease-363m",
-      "riot-platforms-2026-08-ddtl-573m",
-      "meta-el-paso-jv-blackrock-2026-07-senior-notes-12-5b",
-      "sharon-ai-2026-06-convertible-notes-700m",
-      "anthropic-2026-06-equipment-lease-35b",
-      "related-digital-oracle-michigan-2026-04-senior-notes-14b",
-      "project-jupiter-oracle-new-mexico-2025-11-project-finance-18b"
-    ],
-    "removed_since_last_run": [
-      "nscale-2026-09-convertible-notes-2-1b"
-    ]
+    "new_since_last_run": [],
+    "removed_since_last_run": []
   },
   "deals": [
     {
