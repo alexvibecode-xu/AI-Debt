@@ -1,7 +1,7 @@
 {
   "meta": {
     "source_url": "https://www.amcompute.com/gpu-financing-tracker",
-    "scraped_at": "2026-12-15T09:49:26+00:00",
+    "scraped_at": "2026-12-16T05:44:17+00:00",
     "upstream_updated": "December 1, 2026",
     "deal_count": 132,
     "total_musd": 484493.0,
@@ -59,9 +59,9 @@
       "source_name": "Investing.com (citing Bloomberg)",
       "source_url": "https://za.investing.com/news/stock-market-news/coreweave-seeks-43-billion-loan-to-finance-gpu-infrastructure-for-meta-contract-4601024",
       "first_seen": "2026-12-02",
-      "rating": null,
-      "rating_detail": null,
-      "rating_source_url": null,
+      "rating": "A- (Fitch) · Baa1 (Moody's) · A (low) (DBRS)",
+      "rating_detail": "DDTL 4.5 · on record 2026-12-14 · offtaker: Customer redacted in the filing; release: 'investment-grade customer'; Meta per press",
+      "rating_source_url": "https://ccir.io/credit#rated",
       "bbg_ids": []
     },
     {
