@@ -1,7 +1,7 @@
 window.DEALS = {
   "meta": {
     "source_url": "https://www.amcompute.com/gpu-financing-tracker",
-    "scraped_at": "2026-12-28T22:10:42+00:00",
+    "scraped_at": "2026-12-28T23:12:51+00:00",
     "upstream_updated": "December 1, 2026",
     "deal_count": 133,
     "total_musd": 484793.0,
